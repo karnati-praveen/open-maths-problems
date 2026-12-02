@@ -1,6 +1,6 @@
 # A counterexample to the dual-pair conjecture of Olarte–Santos–Spreer–Stump
 
-**Status: the conjecture is false (disproved here, d = 2). The 7-vertex counterexample is the smallest possible. No earlier public refutation was found (searched 2026-12-02).**
+**Status: the conjecture is false (disproved here, d = 2; machine-checked in Lean 4 + Mathlib). The 7-vertex counterexample is the smallest possible. No earlier public refutation was found (searched 2026-12-02).**
 
 ## The conjecture
 
@@ -69,6 +69,7 @@ Swapping U₁ and U₂ gives the same argument, because (U₂, U₁) is also a d
 | Independent referee | Separate code: all 15,936 antichains of the octahedron, giving 256 ordered dual pairs in 14 isomorphism classes, none of this type; link realisations in a 3-sphere and a 4-sphere; loophole review against the paper's wording | `code/verify_counterexample.py`, `referee_report.md` |
 | Minimality | Every graph on ≤ 6 vertices | `code/check_minimal_size.py` |
 | Hand proof | Above, checked by two reviewers | — |
+| Lean 4 kernel check | Definitions from the paper, the conjecture for all d, and `theorem conj38_false : ¬ Conj38`. It uses only the standard axioms (propext, Classical.choice, Quot.sound) | `lean/Conj38.lean`, `lean/README.md` |
 | Prior art | arXiv v1/v2 and the JCTA text; citing works (OpenAlex, Semantic Scholar); author pages; MathOverflow, Math.SE, GitHub, lefttosolve, Open Problem Garden, MathDB, X | `prior_art.md` |
 
 All scripts use only the Python standard library: `python code/<script>.py`.
